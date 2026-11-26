@@ -687,7 +687,8 @@ extern void bordes_x(const char* path, const char* mask) {
                 int izquierda = arr_in_bn[index - 1];
                 int derecha = arr_in_bn[index + 1];
 
-                int diferencia = abs(derecha - izquierda) / 2;
+                int diferencia = abs(derecha - izquierda) * 3;
+                if (diferencia > 255) diferencia = 255;
                 arr_out[index] = (unsigned char)diferencia;
             }
             else {
@@ -797,7 +798,8 @@ extern void bordes_y(const char* path, const char* mask) {
                 int arriba = arr_in_bn[index - ancho];
                 int abajo = arr_in_bn[index + ancho];
 
-                int diferencia = abs(abajo - arriba) / 2;
+                int diferencia = abs(abajo - arriba) * 3;
+                if (diferencia > 255) diferencia = 255;
                 arr_out[index] = (unsigned char)diferencia;
             }
             else {

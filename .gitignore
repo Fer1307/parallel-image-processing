@@ -36,3 +36,4 @@ compile_commands.json
 # Archivos del sistema
 .DS_Store
 Thumbs.db
+main_interfaz
